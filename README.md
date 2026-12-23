@@ -57,13 +57,16 @@ Create `.env`:
 PORT=3001
 CORS_ORIGIN=http://localhost:5173
 MONGODB_URI=mongodb://localhost:27017
-ACCESS_TOKEN_SECRET=a_long_random_string
+ACCESS_TOKEN_SECRET=same_long_random_string
 REFRESH_TOKEN_SECRET=another_long_random_string
-JWT_SECRET=the_same_value_as_ACCESS_TOKEN_SECRET
+JWT_SECRET=same_long_random_string
 CLOUDINARY_CLOUD_NAME=your_cloud_name
 CLOUDINARY_API_KEY=your_key
 CLOUDINARY_API_SECRET=your_secret
 ```
+
+Use one random string for both `ACCESS_TOKEN_SECRET` and `JWT_SECRET`, and a different one
+for `REFRESH_TOKEN_SECRET`.
 
 Start it, then open http://localhost:3001/api/v1/healthcheck:
 
